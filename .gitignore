@@ -1,0 +1,7 @@
+node_modules/
+output/
+*.tar.gz
+makefun-keypair.json
+wallet.json
+credentials
+.makefun/keypairs/
